@@ -1,7 +1,6 @@
-Welcome to the KaplanMeier wiki!
+<span id="kaplanmeier-module"></span><h1>The KaplanMeier module</h1>
 
-
-<span id="kaplanmeier-module"></span><h1>KaplanMeier module</h1>
+<p>Below is the API documentation for the Kaplan-Meier code contained here at <a href="https://github.com/sflury/KaplanMeier">sflury/KaplanMeier</a>
 
 <dl class="py function">
 <dt class="sig sig-object py" id="KaplanMeier.km_curve">
